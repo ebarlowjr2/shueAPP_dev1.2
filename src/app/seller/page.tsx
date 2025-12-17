@@ -2,10 +2,10 @@
 
 import { useState } from 'react'
 import Link from 'next/link'
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
-import { Button } from '@/components/ui/button'
-import { Badge } from '@/components/ui/badge'
-import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/Card'
+import { Button } from '@/components/Button'
+import { Badge } from '@/components/Badge'
+import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/Tabs'
 import { 
   Package, 
   Gavel, 
@@ -15,8 +15,8 @@ import {
   DollarSign,
   Plus
 } from 'lucide-react'
-import InventoryManagement from '@/components/seller/inventory-management'
-import AuctionManagement from '@/components/seller/auction-management'
+import InventoryManagement from '@/components/seller/InventoryManagement'
+import AuctionManagement from '@/components/seller/AuctionManagement'
 
 // Mock seller data - in real app this would come from auth/API
 const currentSeller = {
